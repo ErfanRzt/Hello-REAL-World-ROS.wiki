@@ -1,4 +1,4 @@
-### Table of Contents
+# Table of Contents
 1. Fundamental ROS Concepts
 2. Building Your Own ROS Application
 3. ROS Services
